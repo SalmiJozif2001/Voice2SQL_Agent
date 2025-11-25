@@ -1,0 +1,13 @@
+streamlit
+streamlit-audiorecorder
+openai>=1.0.0
+git+https://github.com/openai/whisper.git
+torch==2.9.1+cpu
+sqlalchemy
+pandas
+pydantic
+python-dotenv
+# Database Drivers
+psycopg2-binary
+pymysql
+cryptography
